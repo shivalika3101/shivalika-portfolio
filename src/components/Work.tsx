@@ -24,6 +24,29 @@ interface Project {
 const projects: Project[] = [
   {
     id: "01",
+    name: "UK Visa Guidance Assistant",
+    category: "Retrieval-Augmented Generation (RAG) Chatbot",
+    tag: "Solo project",
+    description:
+      "A chatbot that answers questions about the UK Student, Graduate and Skilled Worker visas using only 24 official GOV.UK pages. I download the pages from the GOV.UK Content API, split them into 1,813 chunks, embed them with sentence-transformers and store them in ChromaDB. Each answer cites its sources with numbered links and a last-updated date, says \"I don't know\" when the pages don't cover the question, and a change tracker logs GOV.UK edits and re-indexes only the pages that changed.",
+    results:
+      "Evaluated on 40 hand-written questions across three versions: answer accuracy 86% → 96%, citation accuracy 88% → 100%, 100% refusal on out-of-scope questions, and \"what changed\" questions 60% → 100% after adding the change log.",
+    stack: "Python, ChromaDB, sentence-transformers, LangChain text splitters, Groq LLM, Streamlit",
+    links: [
+      {
+        label: "Live demo",
+        url: "https://uk-visa-guide.streamlit.app",
+      },
+      {
+        label: "GitHub",
+        url: "https://github.com/shivalika3101/uk-visa-guidance-assistant",
+      },
+    ],
+    image: "/images/uk-visa-assistant-project.png",
+    alt: "UK Visa Guidance Assistant Updates page listing recent GOV.UK changes to Student and Skilled Worker guidance",
+  },
+  {
+    id: "02",
     name: "Building Energy Prediction",
     category: "Machine Learning and Time-Series Forecasting",
     tag: "Team project (6 people)",
@@ -42,7 +65,7 @@ const projects: Project[] = [
     alt: "Bar chart of RMSLE: median baseline 1.33, my tuned LightGBM 0.509, team ensemble 0.50",
   },
   {
-    id: "02",
+    id: "03",
     name: "WasteWise AI",
     category: "Full-Stack Machine Learning Web Application",
     tag: "Team project",
@@ -58,7 +81,7 @@ const projects: Project[] = [
     alt: "WasteWise AI home page",
   },
   {
-    id: "03",
+    id: "04",
     name: "AI Jobs Market Dashboard",
     category: "Data Analysis and Visualisation",
     tag: "Solo project",
@@ -81,7 +104,7 @@ const projects: Project[] = [
     alt: "AI Job Market dashboard overview with filters, KPI cards (15,000 postings, $99,705 median salary, 20 countries, 33% fully remote) and key takeaways",
   },
   {
-    id: "04",
+    id: "05",
     name: "Fluffy AI Assistant",
     category: "Python Automation Project",
     description:
@@ -97,7 +120,7 @@ const projects: Project[] = [
     alt: "Fluffy AI Assistant interface",
   },
   {
-    id: "05",
+    id: "06",
     name: "Image Analysis Project",
     category: "Python Image Processing Project",
     description:
